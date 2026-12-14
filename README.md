@@ -52,7 +52,7 @@ pip install torch matplotlib jupyter
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/makemore.git
+   git clone https://github.com/bariserdogan39/makemore.git
    cd makemore
    ```
 2. Download `names.txt` (one name per line) and place it in the project root. The dataset is not included in this repository; it comes from Andrej Karpathy's [makemore repository](https://github.com/karpathy/makemore/blob/master/names.txt):
