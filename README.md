@@ -76,6 +76,3 @@ makemore/
 
 The code in this notebook was written by me after studying Andrej Karpathy's [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) lecture on makemore. Thanks to him for the excellent teaching. The `names.txt` dataset comes from his [makemore](https://github.com/karpathy/makemore) repository.
 
-## License
-
-This project is released under the MIT License. See `LICENSE` for details.
